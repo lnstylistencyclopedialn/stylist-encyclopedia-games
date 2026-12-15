@@ -491,7 +491,7 @@ document.getElementById("darkBtn").onclick = () => {
 const $ = id => document.getElementById(id);
 const THUMB = "https://raw.githubusercontent.com/V1si0n-LNpr3D1cf0r/mn-dump-st/main/";
 const ICON = "https://raw.githubusercontent.com/V1si0n-LNpr3D1cf0r/mn-dump-icons/main/";
-const DAT_URL = "https://github.com/lnstylistencyclopedialn/stylistencyclopedia.github.io/tree/3196f6041e8eb26a5eed397d05089aa8fa70857b/data";
+const DAT_URL = "./data/suit_gallery.dat";
 const CATS = {7:"Festivals",8:"Troupe",9:"Four Seasons",10:"Stars",11:"Apple",12:"Lilith",13:"Cloud",14:"Pigeon",15:"North",16:"Wasteland",17:"Ruin Island",18:"Happiness",19:"Story Suits",20:"Treasured Memories",21:"Wonder Museum",22:"Fossil Hall",23:"Star Hall",24:"Imperial Garden",25:"Wu Elegance",26:"Treasure",27:"Classic",28:"Luxury",29:"Fairy Tale",30:"Gallery",31:"Secret Hall",32:"Yue Charm",33:"Chronicles of Time"};
 const catName = c => CATS[c] || (c ? "Category " + c : "Other");
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
